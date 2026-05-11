@@ -8,7 +8,6 @@ body {
     font-size: 1.15rem;
     line-height: 1.5;
     text-align: center;
-    background-image: url('wallpaper-bg.jpg');
 }
 
 h1 {
@@ -17,3 +16,23 @@ h1 {
 
 
 /* ============ Student code ============ */
+p { margin-left: auto; 
+    margin-right: auto;
+    padding:10px;
+    width: 600px;
+}
+#plum{background-color: plum;
+color: black;
+border: ridge #a0dda0 10px;}
+
+#linen {background-color:linen;
+border: ridge #e6f0fa 10px;}
+
+#floralwhite {background-color: floralwhite;
+border: ridge #f0f5ff 10px;}
+
+#mediumspringgreen {background-color: mediumspringgreen;
+border: ridge #fa0060 10px;}
+
+#peachpuff {background-color: peachpuff;
+border: ridge #b9deff 10px;}
